@@ -174,16 +174,12 @@ Then open **http://localhost:5173** in your browser.
 ## 📸 Screenshots
 
 ### Login Page
-> Dark split-screen login with animated gradient background and role selection
+![Login](docs/screenshots/login.png)
+> Dark split-screen layout with animated gradient background, role selector (Student / Researcher / Admin), and gradient sign-in button.
 
-### Dashboard — Upload
-> Drag-and-drop PDF upload with AI analysis status
-
-### Dashboard — My Library
-> Paper library with AI analysis panel (Summary · Chat · Flashcards tabs)
-
-### Analytics Dashboard
-> Topic distribution charts and upload trends with Recharts
+### Register Page
+![Register](docs/screenshots/register.png)
+> Account creation with feature checklist, privacy-first messaging, and role selection.
 
 ---
 
