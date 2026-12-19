@@ -173,13 +173,8 @@ Then open **http://localhost:5173** in your browser.
 
 ## 📸 Screenshots
 
-### Login Page
-![Login](docs/screenshots/login.png)
-> Dark split-screen layout with animated gradient background, role selector (Student / Researcher / Admin), and gradient sign-in button.
-
-### Register Page
-![Register](docs/screenshots/register.png)
-> Account creation with feature checklist, privacy-first messaging, and role selection.
+### Dashboard
+![Dashboard](docs/screenshots/dashboard.png)
 
 ---
 
