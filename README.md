@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="docs/screenshots/login.png" alt="PaperMind Logo" width="80" style="border-radius:16px"/>
-
 # PaperMind
 
 ### Intelligent Research Platform
