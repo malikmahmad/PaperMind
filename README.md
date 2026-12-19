@@ -173,6 +173,12 @@ Then open **http://localhost:5173** in your browser.
 
 ## 📸 Screenshots
 
+### Login Page
+![Login](docs/screenshots/login.png)
+
+### Register Page
+![Register](docs/screenshots/register.png)
+
 ### Dashboard
 ![Dashboard](docs/screenshots/dashboard.png)
 
