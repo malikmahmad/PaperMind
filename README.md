@@ -428,6 +428,7 @@ Copyright © 2026 **Muhammad Ahmad**
 <div align="center">
 
 **PaperMind** — Read smarter. Research faster. Stay private.
+
 <sub>Built with React · Spring Boot · FastAPI · MySQL · Local NLP · No Cloud Required</sub>
 <br/>
 ⭐ If you find this project useful, please consider giving it a star on GitHub!
