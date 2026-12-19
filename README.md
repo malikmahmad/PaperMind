@@ -431,6 +431,6 @@ Copyright © 2026 **Muhammad Ahmad**
 <br/>
 <sub>Built with React · Spring Boot · FastAPI · MySQL · Local NLP · No Cloud Required</sub>
 <br/>
-⭐ If you find this project useful, please consider giving it a star on GitHub!
+If you find this project useful, please consider giving it a star on GitHub!...⭐
 
 </div>
