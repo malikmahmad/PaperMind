@@ -1,0 +1,46 @@
+# ── Python AI Service ──────────────────────────────────
+ai-service/venv/
+ai-service/__pycache__/
+ai-service/*.pyc
+ai-service/*.pyo
+*.egg-info/
+
+# ── Java / Maven Backend ────────────────────────────────
+backend/target/
+backend/uploads/
+*.class
+*.jar
+*.war
+*.nar
+*.ear
+
+# ── Node / React Frontend ───────────────────────────────
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# ── MySQL / Database ────────────────────────────────────
+*.sql
+*.dump
+
+# ── Logs & temp files ───────────────────────────────────
+*.log
+*.tmp
+*.bak
+
+# ── OS files ────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDE / Editor ────────────────────────────────────────
+.idea/
+.vscode/
+*.iml
+*.suo
+*.user
+
+# ── Environment / Secrets ───────────────────────────────
+.env
+.env.local
+.env.production
